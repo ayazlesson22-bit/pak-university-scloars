@@ -180,6 +180,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "verified": true
   },
   {
+    "id": "various-partner-universities-in-the-uk-british-council-great-scholarships-for-pakistan",
+    "title": "British Council GREAT Scholarships for Pakistan",
+    "university": "Various Partner Universities in the UK",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-06-01",
+    "excerpt": "The GREAT Scholarships program provides financial support for Pakistani students pursuing a one-year postgraduate master's degree in the UK. Scholars receive a minimum of £10,000 towards tuition fees for a wide range of academic subjects.",
+    "link": "https://www.britishcouncil.pk/study-uk/scholarships/great-scholarships",
+    "published_at": "2026-11-28",
+    "verified": true
+  },
+  {
     "id": "government-of-khyber-pakhtunkhwa-higher-education-department-kpk-kpk-educational-endowment-fund-kpk-eef-scholarship",
     "title": "KPK Educational Endowment Fund (KPK-EEF) Scholarship",
     "university": "Government of Khyber Pakhtunkhwa / Higher Education Department KPK",
@@ -216,6 +228,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "verified": true
   },
   {
+    "id": "ghulam-ishaq-khan-institute-of-engineering-sciences-and-technology-giki-giki-merit-scholarship-scheme",
+    "title": "GIKI Merit Scholarship Scheme",
+    "university": "Ghulam Ishaq Khan Institute of Engineering Sciences and Technology (GIKI)",
+    "type": "merit",
+    "category": "University",
+    "deadline": "2027-07-10",
+    "excerpt": "Awarded to top-ranking applicants entering undergraduate engineering and management programs based on their entry test performance and academic record. It covers substantial tuition fee concessions for the entire duration of the degree program.",
+    "link": "https://giki.edu.pk/admissions/financial-assistance/",
+    "published_at": "2026-11-28",
+    "verified": true
+  },
+  {
     "id": "fast-nuces-fast-nuces-financial-assistance-and-merit-scholarship",
     "title": "FAST-NUCES Financial Assistance and Merit Scholarship",
     "university": "FAST-NUCES",
@@ -237,6 +261,30 @@ window.PK_SCHOLARSHIPS_DATA = [
     "excerpt": "NUST offers internal financial assistance to undergraduate students who demonstrate genuine financial need alongside academic competence. Depending on the financial assessment, aid packages can cover partial to substantial portions of tuition fees.",
     "link": "https://nust.edu.pk/admissions/scholarships/",
     "published_at": "2026-11-22",
+    "verified": true
+  },
+  {
+    "id": "national-university-of-sciences-and-technology-nust-nust-merit-scholarship-for-undergraduate-programs",
+    "title": "NUST Merit Scholarship for Undergraduate Programs",
+    "university": "National University of Sciences and Technology (NUST)",
+    "type": "merit",
+    "category": "University",
+    "deadline": "2027-08-01",
+    "excerpt": "Designed to reward academic excellence, this scholarship is granted to high-achieving students who secure top positions in the NUST Entry Test (NET) and board examinations. The award covers varying percentages of tuition fees across engineering, IT, and business disciplines.",
+    "link": "https://nust.edu.pk/admissions/scholarships/",
+    "published_at": "2026-11-28",
+    "verified": true
+  },
+  {
+    "id": "higher-education-commission-hec-pakistan-rmi-hec-rehman-medical-institute-joint-scholarship",
+    "title": "HEC-Rehman Medical Institute Joint Scholarship",
+    "university": "Higher Education Commission (HEC) Pakistan / RMI",
+    "type": "partial",
+    "category": "Government",
+    "deadline": "2027-08-15",
+    "excerpt": "A targeted financial assistance program facilitated via HEC for deserving students enrolled in allied health sciences and medical degree programs. It covers partial tuition fee waivers and stipends for talented individuals from low-income backgrounds.",
+    "link": "https://www.hec.gov.pk",
+    "published_at": "2026-11-28",
     "verified": true
   },
   {
@@ -297,6 +345,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "excerpt": "Targeted at Pakistani candidates from disadvantaged backgrounds who have the potential to bring about developmental change. It funds full-time Master's study at participating UK universities, including airfare, tuition fees, and maintenance allowances.",
     "link": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
     "published_at": "2026-11-22",
+    "verified": true
+  },
+  {
+    "id": "higher-education-commission-hec-partner-pakistani-universities-usaid-funded-merit-and-needs-based-scholarship-program",
+    "title": "USAID funded Merit and Needs-Based Scholarship Program",
+    "university": "Higher Education Commission (HEC) / Partner Pakistani Universities",
+    "type": "fully-funded",
+    "category": "Government",
+    "deadline": "2027-10-30",
+    "excerpt": "This prestigious program offers fully-funded undergraduate and graduate opportunities at participating Pakistani universities for financially disadvantaged students. It covers complete tuition fees, accommodation, books, and a monthly living stipend.",
+    "link": "https://www.hec.gov.pk/english/scholarshipsacts/usaid-msp",
+    "published_at": "2026-11-28",
     "verified": true
   }
 ];
