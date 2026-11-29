@@ -36,6 +36,18 @@
     "verified": true
   },
   {
+    "id": "government-of-turkey-turkiye-burslari-scholarships",
+    "title": "Turkiye Burslari Scholarships",
+    "university": "Government of Turkey",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-02-20",
+    "excerpt": "A prestigious, fully-funded government scholarship program for international students, including Pakistanis, to study at undergraduate, master's, and PhD levels in Turkey. It covers university tuition fees, accommodation, monthly stipend, health insurance, and a one-year Turkish language course.",
+    "link": "https://www.turkiyeburslari.gov.tr/",
+    "published_at": "2026-11-29",
+    "verified": true
+  },
+  {
     "id": "government-of-turkey-turkiye-burslari-scholarship-program",
     "title": "Turkiye Burslari Scholarship Program",
     "university": "Government of Turkey",
@@ -312,6 +324,18 @@
     "verified": true
   },
   {
+    "id": "quaid-i-azam-university-islamabad-quaid-i-azam-university-merit-scholarships",
+    "title": "Quaid-i-Azam University Merit Scholarships",
+    "university": "Quaid-i-Azam University Islamabad",
+    "type": "merit",
+    "category": "University",
+    "deadline": "2027-09-30",
+    "excerpt": "Provided by Quaid-i-Azam University to top-ranking students enrolled in undergraduate and postgraduate programs based on their academic performance in semester or entry examinations. The scholarship provides financial relief through tuition fee waivers and cash awards to encourage academic excellence.",
+    "link": "https://qau.edu.pk/",
+    "published_at": "2026-11-29",
+    "verified": true
+  },
+  {
     "id": "government-of-balochistan-balochistan-educational-endowment-fund-beef-scholarship",
     "title": "Balochistan Educational Endowment Fund (BEEF) Scholarship",
     "university": "Government of Balochistan",
@@ -357,6 +381,18 @@
     "excerpt": "This prestigious program offers fully-funded undergraduate and graduate opportunities at participating Pakistani universities for financially disadvantaged students. It covers complete tuition fees, accommodation, books, and a monthly living stipend.",
     "link": "https://www.hec.gov.pk/english/scholarshipsacts/usaid-msp",
     "published_at": "2026-11-28",
+    "verified": true
+  },
+  {
+    "id": "university-of-engineering-and-technology-uet-lahore-uet-lahore-merit-and-need-based-scholarships",
+    "title": "UET Lahore Merit and Need-Based Scholarships",
+    "university": "University of Engineering and Technology (UET) Lahore",
+    "type": "partial",
+    "category": "University",
+    "deadline": "2027-11-15",
+    "excerpt": "Designed for engineering and technology undergraduate students demonstrating exceptional academic records or severe financial hardships. The scheme offers semester fee concessions, tuition waivers, and stipends funded via university endowments and alumni donations.",
+    "link": "https://www.uet.edu.pk/",
+    "published_at": "2026-11-29",
     "verified": true
   }
 ]
