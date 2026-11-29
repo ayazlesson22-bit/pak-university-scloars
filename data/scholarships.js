@@ -120,6 +120,30 @@ window.PK_SCHOLARSHIPS_DATA = [
     "verified": true
   },
   {
+    "id": "china-scholarship-council-hec-pakistan-chinese-government-scholarship-council-csc-program",
+    "title": "Chinese Government Scholarship Council (CSC) Program",
+    "university": "China Scholarship Council / HEC Pakistan",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-04-01",
+    "excerpt": "Provides full financial support for Pakistani students wishing to undertake undergraduate, master's, and doctoral studies in designated Chinese universities. Coverage includes tuition, accommodation, living allowance, and comprehensive medical insurance.",
+    "link": "https://www.campuschina.org",
+    "published_at": "2026-11-29",
+    "verified": true
+  },
+  {
+    "id": "lahore-university-of-management-sciences-lums-lahore-university-of-management-sciences-lums-financial-aid",
+    "title": "Lahore University of Management Sciences (LUMS) Financial Aid",
+    "university": "Lahore University of Management Sciences (LUMS)",
+    "type": "partial",
+    "category": "University",
+    "deadline": "2027-04-30",
+    "excerpt": "Provides need-based tuition fee waivers and financial assistance to admitted undergraduate students who demonstrate verified financial constraints. Depending on the financial profile, assistance can cover up to 100% of the tuition fees.",
+    "link": "https://lums.edu.pk/financial-aid",
+    "published_at": "2026-11-29",
+    "verified": true
+  },
+  {
     "id": "department-of-foreign-affairs-and-trade-dfat-government-of-australia-australia-awards-scholarships-aas-for-pakistan",
     "title": "Australia Awards Scholarships (AAS) for Pakistan",
     "university": "Department of Foreign Affairs and Trade (DFAT), Government of Australia",
@@ -141,6 +165,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "excerpt": "A provincial scholarship initiative for domicile holders of Sindh pursuing intermediate, undergraduate, and graduate studies in public and private sector institutions. It covers tuition costs and provides a living allowance for deserving and meritorious youth.",
     "link": "https://seef.sindh.gov.pk/",
     "published_at": "2026-11-27",
+    "verified": true
+  },
+  {
+    "id": "institute-of-business-administration-iba-karachi-iba-national-talent-hunt-program-nthp",
+    "title": "IBA National Talent Hunt Program (NTHP)",
+    "university": "Institute of Business Administration (IBA) Karachi",
+    "type": "fully-funded",
+    "category": "University",
+    "deadline": "2027-05-15",
+    "excerpt": "A rigorous foundation semester and subsequent full undergraduate scholarship targeting talented, underprivileged students from interior Sindh, Balochistan, KPK, Punjab, Gilgit-Baltistan, and FATA. It covers complete tuition, hostel fees, and provides a monthly living allowance.",
+    "link": "https://nthp.iba.edu.pk",
+    "published_at": "2026-11-29",
     "verified": true
   },
   {
@@ -201,6 +237,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "excerpt": "The GREAT Scholarships program provides financial support for Pakistani students pursuing a one-year postgraduate master's degree in the UK. Scholars receive a minimum of £10,000 towards tuition fees for a wide range of academic subjects.",
     "link": "https://www.britishcouncil.pk/study-uk/scholarships/great-scholarships",
     "published_at": "2026-11-28",
+    "verified": true
+  },
+  {
+    "id": "higher-education-commission-hec-pakistan-hec-indigenous-ph-d-fellowship-program",
+    "title": "HEC Indigenous Ph.D. Fellowship Program",
+    "university": "Higher Education Commission (HEC) Pakistan",
+    "type": "fully-funded",
+    "category": "Government",
+    "deadline": "2027-06-30",
+    "excerpt": "Designed to build local research capacity by funding Pakistani and AJK nationals for Ph.D. studies within HEC-recognized universities across Pakistan. The fellowship covers university tuition fees, research grants, and a monthly stipend throughout the degree duration.",
+    "link": "https://www.hec.gov.pk",
+    "published_at": "2026-11-29",
     "verified": true
   },
   {
