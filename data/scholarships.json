@@ -240,6 +240,18 @@
     "verified": true
   },
   {
+    "id": "aga-khan-university-aga-khan-university-examination-board-financial-assistance",
+    "title": "Aga Khan University Examination Board & Financial Assistance",
+    "university": "Aga Khan University",
+    "type": "partial",
+    "category": "Private/NGO",
+    "deadline": "2027-06-30",
+    "excerpt": "Aga Khan University provides extensive need-based financial assistance and partial scholarships to deserving undergraduate medical, nursing, and educational students from across Pakistan. The program evaluates applicants based on their demonstrated financial need to ensure that economic hurdles do not prevent enrollment.",
+    "link": "https://www.aku.edu/admissions/financial-assistance",
+    "published_at": "2026-11-30",
+    "verified": true
+  },
+  {
     "id": "higher-education-commission-hec-pakistan-hec-indigenous-ph-d-fellowship-program",
     "title": "HEC Indigenous Ph.D. Fellowship Program",
     "university": "Higher Education Commission (HEC) Pakistan",
@@ -321,6 +333,18 @@
     "excerpt": "NUST offers internal financial assistance to undergraduate students who demonstrate genuine financial need alongside academic competence. Depending on the financial assessment, aid packages can cover partial to substantial portions of tuition fees.",
     "link": "https://nust.edu.pk/admissions/scholarships/",
     "published_at": "2026-11-22",
+    "verified": true
+  },
+  {
+    "id": "german-academic-exchange-service-daad-daad-helmut-schmidt-programme-master-s-scholarships-for-public-policy",
+    "title": "DAAD Helmut-Schmidt-Programme (Master's Scholarships for Public Policy)",
+    "university": "German Academic Exchange Service (DAAD)",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-07-31",
+    "excerpt": "Aimed at future leaders from developing countries including Pakistan, this DAAD scholarship supports master's studies in public policy and good governance at select German universities. It includes monthly financial support, travel allowances, health insurance, and study-related grants.",
+    "link": "https://www2.daad.de/deutschland/stipenien/datenbank/en/21148-scholarship-database/?detail=50026334",
+    "published_at": "2026-11-30",
     "verified": true
   },
   {
