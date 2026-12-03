@@ -132,6 +132,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "verified": true
   },
   {
+    "id": "university-of-the-punjab-university-of-the-punjab-merit-and-need-based-bursaries",
+    "title": "University of the Punjab Merit and Need-Based Bursaries",
+    "university": "University of the Punjab",
+    "type": "need",
+    "category": "University",
+    "deadline": "2027-04-15",
+    "excerpt": "Punjab University offers internal financial assistance packages and merit scholarships to undergraduate and graduate students enrolled in its various departments. These awards cover partial-to-full tuition fee waivers for high academic achievers and economically disadvantaged youth.",
+    "link": "http://pu.edu.pk/",
+    "published_at": "2026-12-03",
+    "verified": true
+  },
+  {
     "id": "lahore-university-of-management-sciences-lums-lahore-university-of-management-sciences-lums-financial-aid",
     "title": "Lahore University of Management Sciences (LUMS) Financial Aid",
     "university": "Lahore University of Management Sciences (LUMS)",
