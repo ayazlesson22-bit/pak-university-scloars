@@ -72,6 +72,18 @@
     "verified": true
   },
   {
+    "id": "china-scholarship-council-hec-pakistan-chinese-government-scholarship-csc-program-via-hec",
+    "title": "Chinese Government Scholarship (CSC) Program via HEC",
+    "university": "China Scholarship Council & HEC Pakistan",
+    "type": "fully-funded",
+    "category": "Government",
+    "deadline": "2027-03-10",
+    "excerpt": "Offered in collaboration with the Higher Education Commission of Pakistan, this scheme allows Pakistani students to pursue undergraduate, master's, and doctoral degrees at premier Chinese universities. It covers complete tuition, accommodation, comprehensive medical insurance, and a monthly living allowance.",
+    "link": "https://www.hec.gov.pk/english/scholarshipsgrants/Pages/China-Scholarship-Council.aspx",
+    "published_at": "2026-12-04",
+    "verified": true
+  },
+  {
     "id": "higher-education-commission-hec-pakistan-china-scholarship-council-chinese-government-scholarship-csc-bilateral-program",
     "title": "Chinese Government Scholarship (CSC) - Bilateral Program",
     "university": "Higher Education Commission (HEC) Pakistan / China Scholarship Council",
@@ -393,6 +405,18 @@
     "excerpt": "Aimed at supporting undergraduate and graduate students enrolled across various campuses who face economic hurdles. The program provides tuition fee concessions ranging from partial waivers to full coverage based on financial need.",
     "link": "https://www.comsats.edu.pk/Scholarships/",
     "published_at": "2026-11-26",
+    "verified": true
+  },
+  {
+    "id": "german-academic-exchange-service-daad-daad-development-related-postgraduate-courses-epos",
+    "title": "DAAD Development-Related Postgraduate Courses (EPOS)",
+    "university": "German Academic Exchange Service (DAAD)",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-08-31",
+    "excerpt": "Provides professionals and high-achieving university graduates from Pakistan the opportunity to hold a master's or doctoral degree at a German state or state-recognized university. The grant includes financial support for monthly living costs, travel allowances, and health insurance.",
+    "link": "https://www.daad.de/en/studying-in-germany/scholarships/epos/",
+    "published_at": "2026-12-04",
     "verified": true
   },
   {
