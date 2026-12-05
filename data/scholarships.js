@@ -432,6 +432,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "verified": true
   },
   {
+    "id": "uet-taxila-university-of-engineering-and-technology-uet-taxila-merit-scholarships",
+    "title": "University of Engineering and Technology (UET) Taxila Merit Scholarships",
+    "university": "UET Taxila",
+    "type": "merit",
+    "category": "University",
+    "deadline": "2027-09-30",
+    "excerpt": "Awarded to top-ranking undergraduate students enrolled in engineering and allied disciplines at UET Taxila based on semester academic performance. Successful recipients receive tuition fee concessions and merit certificates to encourage academic excellence.",
+    "link": "https://www.uettaxila.edu.pk/",
+    "published_at": "2026-12-05",
+    "verified": true
+  },
+  {
     "id": "quaid-i-azam-university-islamabad-quaid-i-azam-university-merit-scholarships",
     "title": "Quaid-i-Azam University Merit Scholarships",
     "university": "Quaid-i-Azam University Islamabad",
