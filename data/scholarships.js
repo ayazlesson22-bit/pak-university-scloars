@@ -36,6 +36,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "verified": true
   },
   {
+    "id": "government-of-turkey-t-rkiye-burslari-scholarships",
+    "title": "Türkiye Burslari Scholarships",
+    "university": "Government of Turkey",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-02-20",
+    "excerpt": "Open to Pakistani students for undergraduate, master's, and Ph.D. studies in Turkey. Covers tuition fees, accommodation, monthly stipend, health insurance, and one-year Turkish language training.",
+    "link": "https://www.turkiyeburslari.gov.tr",
+    "published_at": "2026-12-06",
+    "verified": true
+  },
+  {
     "id": "government-of-turkey-turkiye-burslari-scholarships",
     "title": "Turkiye Burslari Scholarships",
     "university": "Government of Turkey",
