@@ -252,6 +252,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "verified": true
   },
   {
+    "id": "higher-education-commission-hec-pakistan-hec-need-based-scholarship-program-for-undergraduate-students",
+    "title": "HEC Need-Based Scholarship Program for Undergraduate Students",
+    "university": "Higher Education Commission (HEC) Pakistan",
+    "type": "need",
+    "category": "Government",
+    "deadline": "2027-05-30",
+    "excerpt": "A major nationwide initiative funded by HEC to assist financially constrained students admitted to partner public sector universities across Pakistan. The program covers university tuition fees along with a living allowance for the duration of the undergraduate degree.",
+    "link": "https://www.hec.gov.pk/english/services/students/NBS/Pages/default.aspx",
+    "published_at": "2026-12-07",
+    "verified": true
+  },
+  {
     "id": "ministry-of-education-culture-sports-science-and-technology-mext-japan-mext-research-student-scholarship-for-pakistan",
     "title": "MEXT Research Student Scholarship for Pakistan",
     "university": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan",
