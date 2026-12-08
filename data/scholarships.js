@@ -372,6 +372,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "verified": true
   },
   {
+    "id": "institute-of-business-administration-iba-karachi-iba-karachi-financial-assistance-and-merit-scholarships",
+    "title": "IBA Karachi Financial Assistance and Merit Scholarships",
+    "university": "Institute of Business Administration (IBA), Karachi",
+    "type": "need",
+    "category": "University",
+    "deadline": "2027-07-15",
+    "excerpt": "IBA Karachi offers robust financial aid and merit-based tuition waivers to undergraduate and graduate students who demonstrate academic brilliance but face financial hardships. Assistance ranges from partial fee concessions to complete funding of educational expenses.",
+    "link": "https://www.iba.edu.pk/financial-assistance.php",
+    "published_at": "2026-12-08",
+    "verified": true
+  },
+  {
     "id": "national-university-of-sciences-and-technology-nust-nust-need-based-financial-aid",
     "title": "NUST Need-Based Financial Aid",
     "university": "National University of Sciences and Technology (NUST)",
