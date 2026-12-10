@@ -204,6 +204,18 @@
     "verified": true
   },
   {
+    "id": "united-states-educational-foundation-in-pakistan-usefp-fulbright-student-program-master-s-and-phd",
+    "title": "Fulbright Student Program (Master's and PhD)",
+    "university": "United States Educational Foundation in Pakistan (USEFP)",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-05-15",
+    "excerpt": "This prestigious scholarship funds graduate study in the United States for Pakistani citizens with a 16-year or 4-year undergraduate degree. It covers tuition, living stipends, health insurance, and airfare for Master's and PhD programs across various fields.",
+    "link": "https://www.usefp.org/scholarships/fulbright-degree.cfm",
+    "published_at": "2026-12-10",
+    "verified": true
+  },
+  {
     "id": "institute-of-business-administration-iba-karachi-iba-national-talent-hunt-program-nthp",
     "title": "IBA National Talent Hunt Program (NTHP)",
     "university": "Institute of Business Administration (IBA) Karachi",
@@ -441,6 +453,18 @@
     "excerpt": "Aimed at supporting undergraduate and graduate students enrolled across various campuses who face economic hurdles. The program provides tuition fee concessions ranging from partial waivers to full coverage based on financial need.",
     "link": "https://www.comsats.edu.pk/Scholarships/",
     "published_at": "2026-11-26",
+    "verified": true
+  },
+  {
+    "id": "peef-punjab-punjab-educational-endowment-fund-peef-intermediate-graduation-scholarship",
+    "title": "Punjab Educational Endowment Fund (PEEF) Intermediate & Graduation Scholarship",
+    "university": "PEEF Punjab",
+    "type": "partial",
+    "category": "Government",
+    "deadline": "2027-08-30",
+    "excerpt": "Targeted at talented and financially constrained students domiciled in Punjab, this scholarship supports intermediate and undergraduate level students. It provides financial assistance for tuition and living costs to help students continue their higher education seamlessly.",
+    "link": "https://peef.punjab.gov.pk/",
+    "published_at": "2026-12-10",
     "verified": true
   },
   {
