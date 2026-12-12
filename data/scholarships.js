@@ -204,6 +204,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "verified": true
   },
   {
+    "id": "united-states-educational-foundation-in-pakistan-usefp-fulbright-pakistan-master-s-and-ph-d-program",
+    "title": "Fulbright Pakistan Master's and Ph.D. Program",
+    "university": "United States Educational Foundation in Pakistan (USEFP)",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-05-15",
+    "excerpt": "This prestigious program funds graduate study for Pakistani citizens in the United States, covering tuition, maintenance allowance, airfare, and health insurance. Applicants must hold a 16-year bachelor's degree (or 4-year equivalent) and strong GRE/GMAT scores.",
+    "link": "https://www.usefp.org/fulbright-degree-program/",
+    "published_at": "2026-12-12",
+    "verified": true
+  },
+  {
     "id": "united-states-educational-foundation-in-pakistan-usefp-fulbright-pakistan-master-s-and-phd-program",
     "title": "Fulbright Pakistan Master's and PhD Program",
     "university": "United States Educational Foundation in Pakistan (USEFP)",
