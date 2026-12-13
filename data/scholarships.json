@@ -1,5 +1,17 @@
 [
   {
+    "id": "tempus-public-foundation-hec-pakistan-stipendium-hungaricum-hungarian-government-scholarship",
+    "title": "Stipendium Hungaricum Hungarian Government Scholarship",
+    "university": "Tempus Public Foundation & HEC Pakistan",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-01-15",
+    "excerpt": "A major European scholarship scheme open to Pakistani students wishing to pursue Bachelor's, Master's, one-tier Master's, and Ph.D. programs in top Hungarian higher education institutions. Benefits include full tuition fee exemption, monthly living stipends, free dormitory accommodation, and medical insurance.",
+    "link": "https://stipendiumhungaricum.hu",
+    "published_at": "2026-12-13",
+    "verified": true
+  },
+  {
     "id": "european-commission-consortium-of-european-universities-erasmus-mundus-joint-masters-emjm-scholarships-for-pakistani-students",
     "title": "Erasmus Mundus Joint Masters (EMJM) Scholarships for Pakistani Students",
     "university": "European Commission (Consortium of European Universities)",
@@ -201,6 +213,18 @@
     "excerpt": "A provincial scholarship initiative for domicile holders of Sindh pursuing intermediate, undergraduate, and graduate studies in public and private sector institutions. It covers tuition costs and provides a living allowance for deserving and meritorious youth.",
     "link": "https://seef.sindh.gov.pk/",
     "published_at": "2026-11-27",
+    "verified": true
+  },
+  {
+    "id": "united-states-educational-foundation-in-pakistan-usefp-fulbright-hays-master-s-and-ph-d-scholarship-program",
+    "title": "Fulbright-Hays Master's and Ph.D. Scholarship Program",
+    "university": "United States Educational Foundation in Pakistan (USEFP)",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-05-11",
+    "excerpt": "A premier international scholarship program funded by the US Department of State, allowing Pakistani students to study for a Master's or Ph.D. degree at accredited US universities. The award covers tuition, maintenance allowances, airfare, and health insurance for all fields of study except clinical medicine.",
+    "link": "https://www.usefp.org/scholarships/fulbright-dt.cfm",
+    "published_at": "2026-12-13",
     "verified": true
   },
   {
