@@ -216,6 +216,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "verified": true
   },
   {
+    "id": "united-states-educational-foundation-in-pakistan-usefp-hec-fulbright-student-program-pakistan",
+    "title": "Fulbright Student Program (Pakistan)",
+    "university": "United States Educational Foundation in Pakistan (USEFP) / HEC",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-05-10",
+    "excerpt": "Financed by the US government, this program funds Pakistani students for master's and Ph.D. degrees at top universities in the United States. The grant covers tuition fees, textbooks, airfare, a living stipend, and health insurance for all eligible academic fields except clinical medicine.",
+    "link": "https://usefp.org/scholarships/fulbright-degree-program.cfm",
+    "published_at": "2026-12-14",
+    "verified": true
+  },
+  {
     "id": "united-states-educational-foundation-in-pakistan-usefp-fulbright-hays-master-s-and-ph-d-scholarship-program",
     "title": "Fulbright-Hays Master's and Ph.D. Scholarship Program",
     "university": "United States Educational Foundation in Pakistan (USEFP)",
