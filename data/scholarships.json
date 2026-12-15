@@ -324,6 +324,18 @@
     "verified": true
   },
   {
+    "id": "aga-khan-university-aku-aga-khan-university-undergraduate-financial-assistance",
+    "title": "Aga Khan University Undergraduate Financial Assistance",
+    "university": "Aga Khan University (AKU)",
+    "type": "need",
+    "category": "University",
+    "deadline": "2027-05-30",
+    "excerpt": "AKU offers need-based financial assistance and interest-free loans to admitted undergraduate students who demonstrate financial need. The program ensures that no eligible student is denied admission due to an inability to pay tuition fees.",
+    "link": "https://www.aku.edu/admissions/financial-assistance",
+    "published_at": "2026-12-15",
+    "verified": true
+  },
+  {
     "id": "higher-education-commission-hec-pakistan-hec-need-based-scholarship-program-for-undergraduate-students",
     "title": "HEC Need-Based Scholarship Program for Undergraduate Students",
     "university": "Higher Education Commission (HEC) Pakistan",
