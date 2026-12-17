@@ -48,6 +48,18 @@
     "verified": true
   },
   {
+    "id": "higher-education-commission-hec-pakistan-china-scholarship-council-chinese-government-scholarship-csc-bilateral-program",
+    "title": "Chinese Government Scholarship (CSC) Bilateral Program",
+    "university": "Higher Education Commission (HEC) Pakistan / China Scholarship Council",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-01-25",
+    "excerpt": "Enables Pakistani students to pursue undergraduate, master's, and doctoral degrees at designated universities across China. The scholarship covers full tuition, comprehensive on-campus accommodation, monthly living allowances, and outpatient medical insurance.",
+    "link": "https://www.hec.gov.pk/english/scholarshipsgrants/lao/cgs/Pages/default.aspx",
+    "published_at": "2026-12-17",
+    "verified": true
+  },
+  {
     "id": "government-of-turkey-t-rkiye-burslari-scholarships",
     "title": "Türkiye Burslari Scholarships",
     "university": "Government of Turkey",
@@ -165,6 +177,18 @@
     "excerpt": "Provides full financial support for Pakistani students wishing to undertake undergraduate, master's, and doctoral studies in designated Chinese universities. Coverage includes tuition, accommodation, living allowance, and comprehensive medical insurance.",
     "link": "https://www.campuschina.org",
     "published_at": "2026-11-29",
+    "verified": true
+  },
+  {
+    "id": "united-states-educational-foundation-in-pakistan-usefp-fulbright-foreign-student-program-for-pakistan",
+    "title": "Fulbright Foreign Student Program for Pakistan",
+    "university": "United States Educational Foundation in Pakistan (USEFP)",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-04-14",
+    "excerpt": "Offered to Pakistani university graduates to pursue funded Master's or PhD degree programs in the United States across diverse academic disciplines. The award covers full tuition fees, textbooks, airfare, health insurance, and a living stipend throughout the duration of study.",
+    "link": "https://usefp.org/scholarships/fulbright-student.cfm",
+    "published_at": "2026-12-17",
     "verified": true
   },
   {
