@@ -60,6 +60,18 @@
     "verified": true
   },
   {
+    "id": "presidency-for-turks-abroad-and-related-communities-ytb-t-rkiye-burslar-turkiye-scholarships",
+    "title": "Türkiye Bursları (Turkiye Scholarships)",
+    "university": "Presidency for Turks Abroad and Related Communities (YTB)",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-02-20",
+    "excerpt": "A government-funded program open to Pakistani citizens applying for undergraduate, Master's, and Ph.D. programs at leading Turkish universities. The scholarship includes full tuition fee waiver, one-year Turkish language course, monthly stipend, university dormitory accommodation, round-trip flight, and comprehensive health insurance.",
+    "link": "https://www.turkiyeburslari.gov.tr/",
+    "published_at": "2026-12-18",
+    "verified": true
+  },
+  {
     "id": "government-of-turkey-t-rkiye-burslari-scholarships",
     "title": "Türkiye Burslari Scholarships",
     "university": "Government of Turkey",
@@ -201,6 +213,18 @@
     "excerpt": "Punjab University offers internal financial assistance packages and merit scholarships to undergraduate and graduate students enrolled in its various departments. These awards cover partial-to-full tuition fee waivers for high academic achievers and economically disadvantaged youth.",
     "link": "http://pu.edu.pk/",
     "published_at": "2026-12-03",
+    "verified": true
+  },
+  {
+    "id": "higher-education-commission-hec-pakistan-hec-overseas-scholarships-for-ms-m-phil-leading-to-ph-d",
+    "title": "HEC Overseas Scholarships for MS/M.Phil. Leading to Ph.D.",
+    "university": "Higher Education Commission (HEC) Pakistan",
+    "type": "fully-funded",
+    "category": "Government",
+    "deadline": "2027-04-30",
+    "excerpt": "This flagship federal initiative supports Pakistani and AJK nationals pursuing doctoral studies at top-ranked universities worldwide in priority national research disciplines. The scholarship package covers university tuition fees, monthly maintenance allowance, return airfare, and settlement allowances.",
+    "link": "https://www.hec.gov.pk/english/scholarshipsgrants/Overseas/OSSPhaseIII/Pages/default.aspx",
+    "published_at": "2026-12-18",
     "verified": true
   },
   {
