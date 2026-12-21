@@ -60,6 +60,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "verified": true
   },
   {
+    "id": "government-of-turkey-t-rkiye-burslar-scholarships",
+    "title": "Türkiye Bursları Scholarships",
+    "university": "Government of Turkey",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-02-20",
+    "excerpt": "An internationally renowned competitive scholarship program open to Pakistani students for undergraduate, master's, and doctoral studies in Turkey. It provides full tuition, monthly stipends, university placement, accommodation, health insurance, and Turkish language courses.",
+    "link": "https://turkiyeburslari.gov.tr/",
+    "published_at": "2026-12-21",
+    "verified": true
+  },
+  {
     "id": "presidency-for-turks-abroad-and-related-communities-ytb-t-rkiye-burslar-turkiye-scholarships",
     "title": "Türkiye Bursları (Turkiye Scholarships)",
     "university": "Presidency for Turks Abroad and Related Communities (YTB)",
