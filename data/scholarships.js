@@ -432,6 +432,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "verified": true
   },
   {
+    "id": "ministry-of-education-culture-sports-science-and-technology-mext-japan-mext-japanese-government-scholarship-for-undergraduate-students",
+    "title": "MEXT Japanese Government Scholarship for Undergraduate Students",
+    "university": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-06-01",
+    "excerpt": "Targeted at Pakistani intermediate or high school graduates wishing to study in Japan, this scholarship covers full tuition, a monthly stipend, and round-trip economy class airfare. Scholars undergo an intensive one-year Japanese language preparatory course before entering university.",
+    "link": "https://www.pk.emb-japan.go.jp/itit_en/mext_scholarship.html",
+    "published_at": "2026-12-22",
+    "verified": true
+  },
+  {
     "id": "ministry-of-education-culture-sports-science-and-technology-mext-japan-mext-japanese-government-scholarship-university-recommendation-direct-placement",
     "title": "MEXT Japanese Government Scholarship (University Recommendation / Direct Placement)",
     "university": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan",
