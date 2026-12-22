@@ -432,6 +432,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "verified": true
   },
   {
+    "id": "ministry-of-education-culture-sports-science-and-technology-mext-japan-mext-japanese-government-scholarship-university-recommendation-direct-placement",
+    "title": "MEXT Japanese Government Scholarship (University Recommendation / Direct Placement)",
+    "university": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-06-01",
+    "excerpt": "The MEXT scholarship is offered to Pakistani nationals for undergraduate, master's, and doctoral studies in Japan. It provides complete financial coverage, including exemption from entrance and tuition fees, a generous monthly stipend, and round-trip airfare.",
+    "link": "https://www.pk.emb-japan.go.jp/itit_en/mext_scholarship.html",
+    "published_at": "2026-12-22",
+    "verified": true
+  },
+  {
     "id": "various-partner-universities-in-the-uk-british-council-great-scholarships-for-pakistan",
     "title": "British Council GREAT Scholarships for Pakistan",
     "university": "Various Partner Universities in the UK",
