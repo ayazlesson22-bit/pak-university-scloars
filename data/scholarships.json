@@ -564,6 +564,18 @@
     "verified": true
   },
   {
+    "id": "aga-khan-university-aku-aga-khan-university-financial-assistance-merit-scholarship",
+    "title": "Aga Khan University Financial Assistance & Merit Scholarship",
+    "university": "Aga Khan University (AKU)",
+    "type": "need",
+    "category": "University",
+    "deadline": "2027-07-15",
+    "excerpt": "AKU offers need-based financial aid and merit-based grants for students admitted to medical, nursing, and educational programs. The assistance is tailored to the financial profile of the student's family, ensuring that deserving individuals can complete their studies without financial distress.",
+    "link": "https://www.aku.edu/admissions/financial-assistance",
+    "published_at": "2026-12-23",
+    "verified": true
+  },
+  {
     "id": "comsats-university-islamabad-comsats-university-islamabad-merit-and-need-based-scholarships",
     "title": "COMSATS University Islamabad Merit and Need-Based Scholarships",
     "university": "COMSATS University Islamabad",
