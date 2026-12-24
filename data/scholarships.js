@@ -468,6 +468,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "verified": true
   },
   {
+    "id": "ministry-of-education-culture-sports-science-and-technology-mext-japan-mext-japanese-government-scholarship-for-undergraduate-and-graduate-students",
+    "title": "MEXT Japanese Government Scholarship for Undergraduate and Graduate Students",
+    "university": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-06-10",
+    "excerpt": "A prestigious Japanese government scholarship open to Pakistani students wishing to pursue undergraduate, master's, or doctoral degrees in Japan. It provides complete exemption from university fees, a generous monthly stipend, and round-trip airfare.",
+    "link": "https://www.pk.emb-japan.go.jp/itpr_en/mext_scholarship.html",
+    "published_at": "2026-12-24",
+    "verified": true
+  },
+  {
     "id": "ministry-of-education-culture-sports-science-and-technology-mext-japan-mext-japanese-government-scholarship-university-recommendation",
     "title": "MEXT Japanese Government Scholarship (University Recommendation)",
     "university": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan",
@@ -561,6 +573,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "excerpt": "Provides tuition fee waivers and financial relief to undergraduate students demonstrating strong academic merit or verified financial distress. The aid scales based on semester performance and family income assessments.",
     "link": "https://www.nu.edu.pk/FinancialAssistance",
     "published_at": "2026-11-26",
+    "verified": true
+  },
+  {
+    "id": "higher-education-commission-hec-pakistan-hec-post-doctoral-fellowship-program",
+    "title": "HEC Post-Doctoral Fellowship Program",
+    "university": "Higher Education Commission (HEC) Pakistan",
+    "type": "fully-funded",
+    "category": "Government",
+    "deadline": "2027-07-15",
+    "excerpt": "Aimed at Pakistani PhD holders working in public and private sector universities or R&D organizations to conduct post-doctoral research abroad. It covers living allowances, return airfare, and research bench fees at host foreign institutions.",
+    "link": "https://www.hec.gov.pk/english/scholarshipsgrants/PDFP/",
+    "published_at": "2026-12-24",
     "verified": true
   },
   {
