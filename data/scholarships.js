@@ -204,6 +204,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "verified": true
   },
   {
+    "id": "china-scholarship-council-csc-via-hec-pakistan-chinese-government-scholarship-csc-program",
+    "title": "Chinese Government Scholarship (CSC Program)",
+    "university": "China Scholarship Council (CSC) via HEC Pakistan",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-04-10",
+    "excerpt": "Offered in collaboration with the Higher Education Commission of Pakistan, this program allows Pakistani nationals to pursue Bachelor's, Master's, or Doctoral degrees at participating Chinese institutions. The scholarship provides comprehensive coverage including tuition, accommodation, comprehensive medical insurance, and a monthly stipend.",
+    "link": "https://www.hec.gov.pk/english/scholarshipsgrants/Pages/China-Scholarship.aspx",
+    "published_at": "2026-12-25",
+    "verified": true
+  },
+  {
     "id": "united-states-educational-foundation-in-pakistan-usefp-fulbright-foreign-student-program-for-pakistan",
     "title": "Fulbright Foreign Student Program for Pakistan",
     "university": "United States Educational Foundation in Pakistan (USEFP)",
@@ -297,6 +309,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "excerpt": "A premier international scholarship program funded by the US Department of State, allowing Pakistani students to study for a Master's or Ph.D. degree at accredited US universities. The award covers tuition, maintenance allowances, airfare, and health insurance for all fields of study except clinical medicine.",
     "link": "https://www.usefp.org/scholarships/fulbright-dt.cfm",
     "published_at": "2026-12-13",
+    "verified": true
+  },
+  {
+    "id": "united-states-educational-foundation-in-pakistan-usefp-hec-fulbright-pakistan-student-program-master-s-and-phd",
+    "title": "Fulbright Pakistan Student Program (Master's and PhD)",
+    "university": "United States Educational Foundation in Pakistan (USEFP) / HEC",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-05-15",
+    "excerpt": "This prestigious fully-funded scholarship covers tuition, maintenance allowance, airfare, and health insurance for Pakistani citizens aiming to pursue Master's or PhD degrees in top US universities. Applicants must hold a 16-year education degree and present strong GRE and TOEFL scores.",
+    "link": "https://www.usefp.org/scholarships/fulbright-degree.cfm",
+    "published_at": "2026-12-25",
     "verified": true
   },
   {
@@ -420,6 +444,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "verified": true
   },
   {
+    "id": "ministry-of-education-culture-sports-science-and-technology-japan-mext-research-student-scholarship-japan",
+    "title": "MEXT Research Student Scholarship (Japan)",
+    "university": "Ministry of Education, Culture, Sports, Science and Technology, Japan",
+    "type": "fully-funded",
+    "category": "International",
+    "deadline": "2027-05-31",
+    "excerpt": "Open to Pakistani graduates and faculty members for Master's and PhD studies in Japan. The scholarship covers full tuition, university entrance examination fees, round-trip airfare, and a generous monthly living stipend without any service obligation post-graduation.",
+    "link": "https://www.pk.emb-japan.go.jp/itit_en/mext_scholarship.html",
+    "published_at": "2026-12-25",
+    "verified": true
+  },
+  {
     "id": "ministry-of-education-culture-sports-science-and-technology-mext-japan-mext-japanese-government-scholarship-research-students",
     "title": "MEXT Japanese Government Scholarship (Research Students)",
     "university": "Ministry of Education, Culture, Sports, Science and Technology (MEXT) Japan",
@@ -489,6 +525,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "excerpt": "A prestigious Japanese government scholarship open to Pakistani students wishing to pursue undergraduate, master's, or doctoral degrees in Japan. It provides complete exemption from university fees, a generous monthly stipend, and round-trip airfare.",
     "link": "https://www.pk.emb-japan.go.jp/itpr_en/mext_scholarship.html",
     "published_at": "2026-12-24",
+    "verified": true
+  },
+  {
+    "id": "higher-education-commission-hec-pakistan-hec-need-based-scholarship-program-for-university-students",
+    "title": "HEC Need-Based Scholarship Program for University Students",
+    "university": "Higher Education Commission (HEC) Pakistan",
+    "type": "need",
+    "category": "Government",
+    "deadline": "2027-06-30",
+    "excerpt": "A nationwide financial aid program deployed across partner public sector universities in Pakistan to support undergraduate and postgraduate students from low-income backgrounds. It covers full or partial tuition fees along with a living stipend depending on assessed financial need.",
+    "link": "https://www.hec.gov.pk/english/scholarshipsgrants/Pages/need-based.aspx",
+    "published_at": "2026-12-25",
     "verified": true
   },
   {
