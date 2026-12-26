@@ -60,6 +60,18 @@ window.PK_SCHOLARSHIPS_DATA = [
     "verified": true
   },
   {
+    "id": "higher-education-commission-hec-pakistan-chinese-government-scholarship-csc-hec-bilateral-program",
+    "title": "Chinese Government Scholarship (CSC) - HEC Bilateral Program",
+    "university": "Higher Education Commission (HEC) Pakistan",
+    "type": "fully-funded",
+    "category": "Government",
+    "deadline": "2027-01-31",
+    "excerpt": "Operated through HEC Pakistan under a government-to-government bilateral agreement, this program offers Pakistani students fully funded undergraduate, graduate, and doctoral placements at designated Chinese universities. The fellowship covers comprehensive university tuition, subsidized campus accommodation, basic medical insurance, and a monthly subsistence allowance.",
+    "link": "https://www.hec.gov.pk",
+    "published_at": "2026-12-26",
+    "verified": true
+  },
+  {
     "id": "government-of-turkey-t-rkiye-burslar-scholarships",
     "title": "Türkiye Bursları Scholarships",
     "university": "Government of Turkey",
